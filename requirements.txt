@@ -1,0 +1,6 @@
+# Job Application Tracker
+# Uses only the Python standard library (sqlite3, csv, json, logging,
+# dataclasses, datetime, statistics) - no external dependencies needed.
+#
+# Dev/testing dependency (optional, for coverage reporting):
+coverage==7.6.4

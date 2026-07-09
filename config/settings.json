@@ -1,0 +1,5 @@
+{
+    "database_path": "data/jobs.db",
+    "log_file": "logs/app.log",
+    "default_follow_up_days": 7
+}
